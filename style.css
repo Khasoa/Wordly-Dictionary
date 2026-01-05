@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f8;
+  color: #2e3a44;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background: #2f5d62;
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 0.4px;
+}
+
+/* MAIN CONTAINER */
+main {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1.2rem;
+}
+
+/* SEARCH FORM */
+#search-form {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+#search-input {
+  flex: 1;
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+  outline: none;
+}
+
+#search-input:focus {
+  border-color: #2f5d62;
+}
+
+/* BUTTON */
+button {
+  padding: 0.9rem 1.4rem;
+  background: #3a7f85;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: #2f5d62;
+}
+
+/* RESULTS CARD */
+#results {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+/* WORD TITLE */
+.word {
+  font-size: 2rem;
+  color: #2f5d62;
+  margin-bottom: 0.5rem;
+}
+
+/* GENERAL PARAGRAPHS */
+#results p {
+  margin: 0.6rem 0;
+}
+
+/* PART OF SPEECH */
+.part {
+  font-weight: 600;
+  margin-top: 1.5rem;
+  text-transform: capitalize;
+  color: #455a64;
+}
+
+/* EXAMPLE */
+.example {
+  font-style: italic;
+  margin-top: 0.4rem;
+  color: #546e7a;
+  padding-left: 0.75rem;
+  border-left: 3px solid #3a7f85;
+}
+
+/* ERROR MESSAGE */
+.error {
+  color: #b00020;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  main {
+    margin: 2rem auto;
+  }
+
+  #search-form {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  #results {
+    padding: 1.5rem;
+  }
+
+  .word {
+    font-size: 1.6rem;
+  }
+}
